@@ -1,4 +1,6 @@
 # UVS - Ubuntu Voice Shell
+<img width="1972" height="816" alt="banner" src="https://github.com/user-attachments/assets/62c2c4c1-2a45-4f8a-8c36-e0ec5450beac" />
+
 
 Control Ubuntu Linux by voice. You speak a command, UVS understands it, runs it safely, and answers by voice.
 
