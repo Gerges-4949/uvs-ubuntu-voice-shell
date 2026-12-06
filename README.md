@@ -162,18 +162,18 @@ The test cases and results are in `docs/UVS_test_cases.xlsx`.
 
 ## Team
 
-Team Leader/Manger : Gerges Gamal
+Team Leader/Manager : Gerges Gamal
 
-| Student | Name |
-|---|---|
-| 1 | Youssef Saudi |
-| 2 | Karim Hassan | 
-| 3 | Mark Atef |
-| 4 | Gerges Gamal |
-| 5 | Pola Amir |
-| 6 | Bavly Sameh |
-| 7 | Mina William |
-| 8 | Victor Fouad |
+| Name |
+|---|
+| Youssef Saudi |
+| Karim Hassan | 
+| Mark Atef |
+| Gerges Gamal |
+| Pola Amir |
+| Bavly Sameh |
+| Mina William |
+| Victor Fouad |
 
 
 
